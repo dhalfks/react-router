@@ -1,0 +1,9 @@
+function Comp1(){
+    return(
+        <div className="comp comp1">
+            <h2>Comp1.jsx Area</h2>
+        </div>
+    )
+}
+
+export default Comp1;

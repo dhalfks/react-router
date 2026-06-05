@@ -31,6 +31,15 @@
 .home>h2, .comp>h2{
   padding: 10px 0;
 }
+.comp1{
+  background-color: rgb(211, 183, 238);
+}
+.comp2{
+  background-color: rgb(241, 193, 193);
+}
+.comp3{
+  background-color: rgb(180, 204, 205);
+}
 .footer{
   background-color: rgb(149, 107, 107);
   height: 50px;
